@@ -1,4 +1,4 @@
-/* cpi_branding v0.1.0 */
+/* cpi_branding v0.1.1 */
 /* ==========================================================================
    CPI desk theme — Custom Profiles Inc.
    ==========================================================================
@@ -166,4 +166,19 @@ input:checked + .slider {
 .page-card-head .app-logo {
 	max-height: 48px;
 	width: auto;
+}
+
+/* NO-VARIABLE EXCEPTION 5: the login page button. login.bundle.css styles
+   .btn-login with a hardcoded near-black background (not routed through
+   --btn-primary) and loads after this sheet - hence the !important. Scoped
+   to the login page wrapper so it cannot leak into the desk. */
+.for-login .btn-login,
+.for-login .btn-login:focus {
+    background-color: var(--btn-primary, #0047BA) !important;
+    border-color: var(--btn-primary, #0047BA) !important;
+    color: #ffffff !important;
+}
+.for-login .btn-login:hover {
+    background-color: #003A99 !important;
+    border-color: #003A99 !important;
 }
