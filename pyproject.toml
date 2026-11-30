@@ -3,7 +3,7 @@ name = "cpi_branding"
 authors = [
     { name = "Custom Profiles Inc.", email = "scott@customprofiles.com"}
 ]
-description = "CSS-only desk theming for Custom Profiles Inc. (cobalt/ink brand tokens, Archivo + IBM Plex Sans)"
+description = "CPI desk theming and purchase approval checks"
 requires-python = ">=3.14"
 readme = "README.md"
 dynamic = ["version"]
